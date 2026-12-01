@@ -1,0 +1,156 @@
+@import 'tailwindcss';
+@font-face { font-family: 'Google Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/google-sans-400-latin-cyrillic-v1.woff2') format('woff2'); }
+@font-face { font-family: 'Google Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/google-sans-500-latin-cyrillic-v1.woff2') format('woff2'); }
+@font-face { font-family: 'Google Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/google-sans-700-latin-cyrillic-v1.woff2') format('woff2'); }
+
+:root {
+  --olam-primary: #2858ff;
+  --olam-accent: #ff3347;
+  --olam-blue-800: #1739b8;
+  --olam-bg-surface: #ffffff;
+  --olam-bg-page: #f8fafd;
+  --olam-bg-soft: #f0f4ff;
+  --olam-border: #d5dde8;
+  --olam-text-primary: #081826;
+  --olam-text-secondary: #66778a;
+  --olam-text-brand: #1a45e6;
+
+  /* Legacy */
+  --color-primary: #2858ff;
+  --color-primary-hover: #1a45e6;
+  --color-primary-light: #ebf0ff;
+  --color-secondary: #ff3347;
+  --color-secondary-hover: #e02838;
+  --color-secondary-light: #ffe8ec;
+}
+
+@layer utilities {
+  .bg-primary {
+    background-color: var(--color-primary);
+  }
+
+  .bg-primary-hover:hover {
+    background-color: var(--color-primary-hover);
+  }
+
+  .bg-primary-light {
+    background-color: var(--color-primary-light);
+  }
+
+  .bg-secondary {
+    background-color: var(--color-secondary);
+  }
+
+  .bg-secondary-hover:hover {
+    background-color: var(--color-secondary-hover);
+  }
+
+  .text-primary {
+    color: var(--color-primary);
+  }
+
+  .btn-primary {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--color-primary-hover);
+  }
+
+  .btn-secondary {
+    background-color: var(--color-secondary);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+  }
+
+  .btn-secondary:hover {
+    background-color: var(--color-secondary-hover);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Google Sans', Arial, sans-serif;
+  color: var(--olam-text-primary);
+}
+
+@layer components {
+  .olam-action {
+    background: var(--olam-primary);
+    color: white;
+    transition: background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+  }
+
+  .olam-action:hover {
+    background: var(--olam-text-brand);
+    box-shadow: 0 8px 18px rgb(40 88 255 / 16%);
+  }
+
+  .olam-action:active,
+  .olam-accent-action:active,
+  .olam-soft-action:active {
+    transform: translateY(1px);
+  }
+
+  .olam-accent-action {
+    background: var(--olam-accent);
+    color: white;
+    transition: background-color 180ms ease, transform 180ms ease;
+  }
+
+  .olam-accent-action:hover {
+    background: #d02f44;
+  }
+
+  .olam-soft-action {
+    transition: background-color 180ms ease, transform 180ms ease;
+  }
+
+  .olam-soft-action:hover {
+    background: var(--olam-bg-soft);
+  }
+
+  .olam-text-link {
+    transition: color 180ms ease;
+  }
+
+  .olam-text-link:hover {
+    color: var(--olam-primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+:where(a, button, [role='button']):focus-visible {
+  outline: 2px solid var(--olam-accent);
+  outline-offset: 3px;
+}
+
+:where(input, textarea, select):focus-visible {
+  outline: 2px solid var(--olam-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

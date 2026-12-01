@@ -1,0 +1,17 @@
+name: olam-design-local
+services:
+  api:
+    build:
+      context: ../../Olam Klinika
+    env_file:
+      - ../../Olam Klinika/.env
+    environment:
+      NODE_ENV: development
+      DB_HOST: host.docker.internal
+      PORT: 3000
+      CORS_ORIGIN: http://127.0.0.1:5173,http://127.0.0.1:5174,http://localhost:5173,http://localhost:5174
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - ../../Olam Klinika/uploads:/app/uploads
+    restart: unless-stopped

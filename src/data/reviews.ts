@@ -1,0 +1,38 @@
+export const reviews = [
+  {
+    id: 1,
+    rating: 5,
+    textRu: 'Отличная клиника! Современное оборудование, внимательные врачи. Особенно благодарна неврологу.',
+    textUz: 'Ajoyib klinika! Zamonaviy uskunalar, e\'tiborli shifokorlar. Ayniqsa nevrologga minnatdorman.',
+    authorRu: 'Марина С.',
+    authorUz: 'Marina S.',
+    date: '2026-08-15',
+  },
+  {
+    id: 2,
+    rating: 5,
+    textRu: 'Быстрая запись, никаких очередей. МРТ сделали в тот же день. Результаты получили сразу.',
+    textUz: 'Tez yozilish, navbat yo\'q. MRT o\'sha kuni qilindi. Natijalarni darhol oldik.',
+    authorRu: 'Алишер Р.',
+    authorUz: 'Alisher R.',
+    date: '2026-08-10',
+  },
+  {
+    id: 3,
+    rating: 5,
+    textRu: 'Чистота, вежливый персонал, удобное расположение. Рекомендую всем!',
+    textUz: 'Tozalik, xushmuomala xodimlar, qulay joylashuv. Hammaga tavsiya qilaman!',
+    authorRu: 'Наталья К.',
+    authorUz: 'Natalya K.',
+    date: '2026-08-05',
+  },
+  {
+    id: 4,
+    rating: 5,
+    textRu: 'Профессиональная диагностика. Врачи объяснили все понятно и подробно.',
+    textUz: 'Professional diagnostika. Shifokorlar hamma narsani aniq va batafsil tushuntirishdi.',
+    authorRu: 'Шерзод М.',
+    authorUz: 'Sherzod M.',
+    date: '2026-07-28',
+  },
+];

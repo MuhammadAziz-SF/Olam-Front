@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import { formatWorkDays, formatDoctorLanguage } from '../src/utils/doctor-display.ts';
+assert.equal(formatWorkDays('monday,tuesday,wednesday,thursday,friday,saturday', 'ru'), 'Понедельник, Вторник, Среда, Четверг, Пятница, Суббота');
+assert.equal(formatWorkDays('monday,tuesday,wednesday,thursday,friday,saturday', 'uz'), 'Dushanba, Seshanba, Chorshanba, Payshanba, Juma, Shanba');
+assert.equal(formatWorkDays([' Monday ', 'sunday', 'Monday'], 'ru'), 'Понедельник, Воскресенье');
+assert.equal(formatWorkDays('Пн,Ср,Пт', 'uz'), 'Dushanba, Chorshanba, Juma');
+assert.equal(formatWorkDays('', 'ru'), '—');
+assert.equal(formatWorkDays(null, 'uz'), '—');
+assert.equal(formatDoctorLanguage('English', 'ru'), 'Английский');
+assert.equal(formatDoctorLanguage('Русский', 'uz'), 'Rus tili');
+assert.equal(formatDoctorLanguage("O'zbek", 'ru'), 'Узбекский');
+assert.equal(formatDoctorLanguage('Uzbek', 'uz'), 'O‘zbek tili');
+assert.equal(formatDoctorLanguage('Custom language', 'ru'), 'Custom language');
+console.log('Doctor display localization: 11 checks passed');

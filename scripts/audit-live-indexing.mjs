@@ -1,0 +1,16 @@
+import fs from 'node:fs/promises';
+const origin='https://olamklinika.uz';
+const sitemapResponse=await fetch(origin+'/sitemap.xml');
+const xml=await sitemapResponse.text();
+const urls=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1].replaceAll('&amp;','&'));
+const [doctors,services]=await Promise.all(['doctors','services'].map(async kind=>(await(await fetch(`${origin}/api/${kind}`)).json()).data));
+const required=[...doctors.map(d=>'/doctors/'+encodeURIComponent(d.slug)),...services.map(s=>'/services/'+encodeURIComponent(s.slug))].flatMap(path=>[origin+path,origin+path+'?lang=uz']);
+const missing=required.filter(url=>!urls.includes(url));
+const results=[];let next=0;
+await Promise.all(Array.from({length:6},async()=>{while(next<urls.length){const url=urls[next++];const response=await fetch(url);const html=await response.text();const robots=[...html.matchAll(/<meta[^>]+name="(?:robots|googlebot)"[^>]+content="([^"]+)"/g)].map(m=>m[1]);results.push({url,status:response.status,robots,xRobotsTag:response.headers.get('x-robots-tag')});}}));
+const failed=results.filter(r=>r.status!==200||[...r.robots,r.xRobotsTag||''].some(v=>/noindex|none/i.test(v)));
+const robotsTxt=await(await fetch(origin+'/robots.txt')).text();
+const report={sitemapStatus:sitemapResponse.status,urlCount:urls.length,doctors:doctors.length,services:services.length,missing,failed,robotsTxt,results};
+await fs.writeFile('C:/Users/muham/Documents/ChatGPT/Olam klinika/design-review/noindex-http-audit-20261027.json',JSON.stringify(report,null,2));
+console.log(JSON.stringify({sitemapStatus:report.sitemapStatus,urls:urls.length,doctors:doctors.length,services:services.length,missing:missing.length,failed:failed.length}));
+if(failed.length||missing.length)process.exitCode=1;

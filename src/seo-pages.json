@@ -1,0 +1,22 @@
+{
+  "/": {
+    "ru": ["OLAM Klinika в Ташкенте — врачи, диагностика и лечение", "Многопрофильная клиника OLAM в Ташкенте: консультации врачей, МРТ, МСКТ и лабораторные исследования. Узнайте об услугах и запишитесь на приём."],
+    "uz": ["OLAM Klinika Toshkent — shifokorlar, diagnostika va davolash", "Toshkentdagi OLAM ko‘p tarmoqli klinikasi: shifokor qabuli, MRT, MSKT va laboratoriya tekshiruvlari. Xizmatlar bilan tanishing va qabulga yoziling."]
+  },
+  "/about": {
+    "ru": ["О клинике OLAM в Ташкенте — команда и направления помощи", "Познакомьтесь с клиникой OLAM в Ташкенте: команда, диагностическое оборудование и подход к лечению. Информация для подготовки к первому визиту."],
+    "uz": ["Toshkentdagi OLAM klinikasi haqida — jamoa va yo‘nalishlar", "OLAM klinikasi jamoasi, diagnostika uskunalari va davolash yondashuvi bilan tanishing. Toshkentdagi klinikaga ilk tashrif uchun ma’lumotlar."]
+  },
+  "/services": {
+    "ru": ["Медицинские услуги в Ташкенте — диагностика и цены | OLAM", "Медицинские услуги клиники OLAM: консультации специалистов, диагностика и исследования. Посмотрите описания, цены и рекомендации перед записью."],
+    "uz": ["Toshkentda tibbiy xizmatlar — diagnostika va narxlar | OLAM", "OLAM klinikasida mutaxassislar qabuli, diagnostika va tekshiruvlar. Xizmat tavsifi, narxlari va qabulga tayyorgarlik ma’lumotlari bilan tanishing."]
+  },
+  "/doctors": {
+    "ru": ["Врачи клиники OLAM в Ташкенте — специалисты и запись", "Выберите врача клиники OLAM по специализации. Опыт, образование, расписание и стоимость консультации помогут подготовиться к записи на приём."],
+    "uz": ["Toshkentdagi OLAM shifokorlari — mutaxassislar va qabul", "OLAM shifokorini mutaxassisligi bo‘yicha tanlang. Ish tajribasi, ma’lumoti, ish jadvali va maslahat narxi bilan tanishib, qabulga yoziling."]
+  },
+  "/contacts": {
+    "ru": ["Контакты OLAM Klinika — адрес и телефон в Ташкенте", "Адрес клиники OLAM в Учтепинском районе Ташкента, телефоны и схема проезда. Свяжитесь с администратором для записи и уточнения времени приёма."],
+    "uz": ["OLAM Klinika bilan aloqa — Toshkentdagi manzil va telefon", "Toshkentning Uchtepa tumanidagi OLAM klinikasi manzili, telefonlari va yo‘l xaritasi. Qabulga yozilish va vaqtini aniqlash uchun bog‘laning."]
+  }
+}

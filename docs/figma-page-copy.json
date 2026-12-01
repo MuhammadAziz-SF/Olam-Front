@@ -1,0 +1,1175 @@
+{
+  "About": [
+    {
+      "path": "01 / About Intro / Hero / Row / Hero / Copy",
+      "text": "ГЛАВНАЯ / О КЛИНИКЕ",
+      "size": 14
+    },
+    {
+      "path": "01 / About Intro / Hero / Row / Hero / Copy",
+      "text": "OLAM — более 10 лет в медицине",
+      "size": 64
+    },
+    {
+      "path": "01 / About Intro / Hero / Row / Hero / Copy",
+      "text": "Мы развиваем многопрофильную медицинскую помощь в Ташкенте и объединяем в одном маршруте консультации специалистов, диагностику, лечение и восстановление.",
+      "size": 18
+    },
+    {
+      "path": "01 / About Intro / Hero / Row / Hero / Copy",
+      "text": "В OLAM принимают взрослых и детей, будущих мам и пациентов старшего возраста. Наша задача — помочь человеку получить понятный план действий и необходимую помощь без лишних переходов между разными медицинскими учреждениями.",
+      "size": 18
+    },
+    {
+      "path": "01 / About Intro / Hero / Row / Hero / Copy / Hero / Trust note",
+      "text": "10+",
+      "size": 44
+    },
+    {
+      "path": "01 / About Intro / Hero / Row / Hero / Copy / Hero / Trust note",
+      "text": "лет опыта в комплексной диагностике и лечении",
+      "size": 16
+    },
+    {
+      "path": "02 / About Story / Story / Header",
+      "text": "КАК МЫ РАБОТАЕМ",
+      "size": 14
+    },
+    {
+      "path": "02 / About Story / Story / Header",
+      "text": "Комплексная помощь — от профилактики до восстановления",
+      "size": 44
+    },
+    {
+      "path": "02 / About Story / Story / Content / Story / Text",
+      "text": "За годы работы команда OLAM накопила опыт комплексного ведения пациентов. Мы рассматриваем диагностику и лечение не как отдельные услуги, а как связанные этапы одного медицинского маршрута.",
+      "size": 18
+    },
+    {
+      "path": "02 / About Story / Story / Content / Story / Text",
+      "text": "Современная диагностическая база помогает врачам получать точные данные даже в сложных случаях, а специалисты разных направлений могут подключаться к лечению тогда, когда это действительно необходимо.",
+      "size": 18
+    },
+    {
+      "path": "02 / About Story / Story / Content / Story / Text",
+      "text": "Мы стремимся, чтобы пациент понимал, зачем назначено исследование, что означает результат и каким будет следующий шаг.",
+      "size": 18
+    },
+    {
+      "path": "02 / About Story / Story / Content / Story / Text",
+      "text": "ДЛЯ КОГО МЫ РАБОТАЕМ",
+      "size": 14
+    },
+    {
+      "path": "02 / About Story / Story / Content / Story / Text",
+      "text": "Взрослые • Дети • Будущие мамы • Пациенты старшего возраста",
+      "size": 16
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Header / Goals / Title",
+      "text": "НАШИ ЦЕЛИ И ЗАДАЧИ",
+      "size": 14
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Header / Goals / Title",
+      "text": "Медицинская помощь должна быть обоснованной и безопасной",
+      "size": 44
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 1 / Goal / 01 / Index",
+      "text": "01",
+      "size": 14
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 1 / Goal / 01 / Copy",
+      "text": "РЕЗУЛЬТАТИВНОСТЬ",
+      "size": 18
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 1 / Goal / 01 / Copy",
+      "text": "Профилактика, диагностика, лечение и реабилитация рассматриваются как последовательные этапы помощи.",
+      "size": 16
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 1 / Goal / 02 / Index",
+      "text": "02",
+      "size": 14
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 1 / Goal / 02 / Copy",
+      "text": "ДОСТУПНОСТЬ",
+      "size": 18
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 1 / Goal / 02 / Copy",
+      "text": "Подбираем индивидуальный комплекс обследований и лечения с использованием современных и проверенных методик.",
+      "size": 16
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 2 / Goal / 03 / Index",
+      "text": "03",
+      "size": 14
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 2 / Goal / 03 / Copy",
+      "text": "БЕЗОПАСНОСТЬ",
+      "size": 18
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 2 / Goal / 03 / Copy",
+      "text": "В процедурах и лечении используем апробированные подходы, материалы и лекарственные средства.",
+      "size": 16
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 2 / Goal / 04 / Index",
+      "text": "04",
+      "size": 14
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 2 / Goal / 04 / Copy",
+      "text": "ОБОСНОВАННОСТЬ",
+      "size": 18
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 2 / Goal / 04 / Copy",
+      "text": "Стремимся назначать только те диагностические тесты и методы лечения, которые действительно нужны пациенту.",
+      "size": 16
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 3 / Goal / 05 / Index",
+      "text": "05",
+      "size": 14
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 3 / Goal / 05 / Copy",
+      "text": "РАЗВИТИЕ СПЕЦИАЛИСТОВ",
+      "size": 18
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 3 / Goal / 05 / Copy",
+      "text": "Врачи OLAM регулярно совершенствуют профессиональные навыки и повышают квалификацию.",
+      "size": 16
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 3 / Goal / 06 / Index",
+      "text": "06",
+      "size": 14
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 3 / Goal / 06 / Copy",
+      "text": "СОТРУДНИЧЕСТВО",
+      "size": 18
+    },
+    {
+      "path": "03 / Goals and Tasks / Goals / Grid / Goals / Row 3 / Goal / 06 / Copy",
+      "text": "Развиваем профессиональные связи и обмен опытом с медицинскими центрами и специалистами.",
+      "size": 16
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Header / Advantages / Title",
+      "text": "ПОЧЕМУ OLAM",
+      "size": 14
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Header / Advantages / Title",
+      "text": "Что мы считаем важным для качественной медицины",
+      "size": 44
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 1 / Advantage",
+      "text": "Экспертная диагностика",
+      "size": 32
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 1 / Advantage",
+      "text": "Современное лечебно-диагностическое оборудование помогает получать качественные данные для принятия решений.",
+      "size": 16
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 1 / Advantage",
+      "text": "Опытная команда",
+      "size": 32
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 1 / Advantage",
+      "text": "Врачи с многолетним опытом и специалисты разных направлений работают в едином медицинском процессе.",
+      "size": 16
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 1 / Advantage",
+      "text": "Гибкий график",
+      "size": 32
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 1 / Advantage",
+      "text": "Пациент может подобрать удобное время для консультации, обследования или лечения.",
+      "size": 16
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 2 / Advantage",
+      "text": "Семейный подход",
+      "size": 32
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 2 / Advantage",
+      "text": "Помогаем взрослым и детям, будущим мамам и пациентам старшего возраста.",
+      "size": 16
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 2 / Advantage",
+      "text": "Комплексность",
+      "size": 32
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 2 / Advantage",
+      "text": "Диагностика, консультации, лаборатория, стационар и хирургическая помощь доступны в рамках одной клиники.",
+      "size": 16
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 2 / Advantage",
+      "text": "Понятный маршрут",
+      "size": 32
+    },
+    {
+      "path": "04 / Why OLAM / Advantages / Grid / Advantages / Row 2 / Advantage",
+      "text": "Объясняем результаты и следующий шаг, чтобы пациент понимал логику обследования и лечения.",
+      "size": 16
+    },
+    {
+      "path": "05 / Team and Technology / TeamTech / Header",
+      "text": "КОМАНДА И ТЕХНОЛОГИИ",
+      "size": 14
+    },
+    {
+      "path": "05 / Team and Technology / TeamTech / Header",
+      "text": "Сильная медицина — это люди, данные и слаженная работа",
+      "size": 44
+    },
+    {
+      "path": "05 / Team and Technology / TeamTech / Row / Team / Copy / Frame 471",
+      "text": "Команда специалистов",
+      "size": 32
+    },
+    {
+      "path": "05 / Team and Technology / TeamTech / Row / Team / Copy / Frame 471",
+      "text": "Профессиональный опыт врача важен не меньше оборудования. Специалисты OLAM постоянно развиваются, повышают квалификацию и при необходимости работают совместно с коллегами других профилей.",
+      "size": 16
+    },
+    {
+      "path": "05 / Team and Technology / TeamTech / Row / Team / Copy",
+      "text": "Посмотреть врачей",
+      "size": 16
+    },
+    {
+      "path": "05 / Team and Technology / TeamTech / Row / Technology / Copy / Frame 470",
+      "text": "Современная диагностика",
+      "size": 32
+    },
+    {
+      "path": "05 / Team and Technology / TeamTech / Row / Technology / Copy / Frame 470",
+      "text": "Оборудование и диагностические методики помогают врачу увидеть клиническую картину точнее и подобрать обоснованную тактику дальнейших действий.",
+      "size": 16
+    },
+    {
+      "path": "05 / Team and Technology / TeamTech / Row / Technology / Copy",
+      "text": "Посмотреть услуги",
+      "size": 16
+    }
+  ],
+  "Services": [
+    {
+      "path": "01 / Services Page Intro / Intro / Meta",
+      "text": "ГЛАВНАЯ / УСЛУГИ",
+      "size": 14
+    },
+    {
+      "path": "01 / Services Page Intro / Intro / Heading",
+      "text": "Услуги",
+      "size": 64
+    },
+    {
+      "path": "01 / Services Page Intro / Intro / Heading",
+      "text": "Консультации специалистов, диагностика, лаборатория, стационар и хирургическая помощь. Выберите нужное направление или найдите услугу по названию.",
+      "size": 18
+    },
+    {
+      "path": "01 / Services Page Intro / Intro / Find service / OLAM / Search",
+      "text": "Найти услугу или направление",
+      "size": 16
+    },
+    {
+      "path": "01 / Services Page Intro / Intro / Find service / Popular categories / Category / ПОПУЛЯРНОЕ",
+      "text": "ПОПУЛЯРНОЕ",
+      "size": 14
+    },
+    {
+      "path": "01 / Services Page Intro / Intro / Find service / Popular categories / Category / ДИАГНОСТИКА",
+      "text": "ДИАГНОСТИКА",
+      "size": 14
+    },
+    {
+      "path": "01 / Services Page Intro / Intro / Find service / Popular categories / Category / КОНСУЛЬТАЦИИ",
+      "text": "КОНСУЛЬТАЦИИ",
+      "size": 14
+    },
+    {
+      "path": "01 / Services Page Intro / Intro / Find service / Popular categories / Category / ЛАБОРАТОРИЯ",
+      "text": "ЛАБОРАТОРИЯ",
+      "size": 14
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Header / Copy",
+      "text": "КАТАЛОГ УСЛУГ",
+      "size": 14
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Header / Copy",
+      "text": "Популярные направления",
+      "size": 44
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Header",
+      "text": "ВСЕ НАПРАВЛЕНИЯ →",
+      "size": 16
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Service / MRI CT 24/7 / Info",
+      "text": "ДИАГНОСТИКА • 24/7",
+      "size": 14
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Service / MRI CT 24/7 / Info",
+      "text": "МРТ / МСКТ",
+      "size": 44
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Service / MRI CT 24/7 / Info",
+      "text": "Исследования круглосуточно. Помогаем подготовиться и объясняем следующий шаг.",
+      "size": 16
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Service / MRI CT 24/7 / Info",
+      "text": "ПОДРОБНЕЕ",
+      "size": 14
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 1 / OLAM/Internal/Service Card / Top",
+      "text": "КОНСУЛЬТАЦИЯ",
+      "size": 14
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 1 / OLAM/Internal/Service Card",
+      "text": "Консультации врачей",
+      "size": 32
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 1 / OLAM/Internal/Service Card",
+      "text": "Первичный приём, повторная консультация и сопровождение лечения.",
+      "size": 16
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 1 / OLAM/Internal/Service Card / Top",
+      "text": "АНАЛИЗЫ",
+      "size": 14
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 1 / OLAM/Internal/Service Card",
+      "text": "Лаборатория",
+      "size": 32
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 1 / OLAM/Internal/Service Card",
+      "text": "Забор биоматериала и результаты в удобном формате.",
+      "size": 16
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 2 / OLAM/Internal/Service Card / Top",
+      "text": "СЕРДЦЕ",
+      "size": 14
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 2 / OLAM/Internal/Service Card",
+      "text": "Кардиология",
+      "size": 32
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 2 / OLAM/Internal/Service Card",
+      "text": "Первичный приём, повторная консультация и сопровождение лечения.",
+      "size": 16
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 2 / OLAM/Internal/Service Card / Top",
+      "text": "УХО • ГОРЛО • НОС",
+      "size": 14
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 2 / OLAM/Internal/Service Card",
+      "text": "ЛОР",
+      "size": 32
+    },
+    {
+      "path": "02 / Services Catalog Mosaic / Catalog / Mosaic / Catalog / Grid / Catalog / Row 2 / OLAM/Internal/Service Card",
+      "text": "Помощь взрослым и детям, диагностика слуха.",
+      "size": 16
+    },
+    {
+      "path": "03 / Services Directory / Directory / Intro",
+      "text": "ПО НАПРАВЛЕНИЯМ",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Intro",
+      "text": "Выберите отделение",
+      "size": 44
+    },
+    {
+      "path": "03 / Services Directory / Directory / Intro",
+      "text": "Если не уверены, с какого специалиста начать, опишите симптом — администратор поможет с выбором.",
+      "size": 16
+    },
+    {
+      "path": "03 / Services Directory / Directory / Intro / Directory / Help",
+      "text": "НЕ НАШЛИ НУЖНОЕ?",
+      "size": 18
+    },
+    {
+      "path": "03 / Services Directory / Directory / Intro / Directory / Help",
+      "text": "Свяжитесь с нами!",
+      "size": 16
+    },
+    {
+      "path": "03 / Services Directory / Directory / Intro / Directory / Help / OLAM / Button",
+      "text": "Позвонить",
+      "size": 18
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Filters / Filter / ВСЕ",
+      "text": "ВСЕ",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Filters / Filter / ДЛЯ ВЗРОСЛЫХ",
+      "text": "ДЛЯ ВЗРОСЛЫХ",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Filters / Filter / ДЛЯ ДЕТЕЙ",
+      "text": "ДЛЯ ДЕТЕЙ",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Filters / Filter / ДИАГНОСТИКА",
+      "text": "ДИАГНОСТИКА",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438",
+      "text": "01",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "НЕВРОЛОГИЯ",
+      "size": 24
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "Нервная система и головные боли",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438",
+      "text": "02",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "ГИНЕКОЛОГИЯ",
+      "size": 24
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "Женское здоровье и диагностика",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438",
+      "text": "03",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "УРОЛОГИЯ",
+      "size": 24
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "Диагностика и лечение",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438",
+      "text": "04",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "ЭНДОКРИНОЛОГИЯ",
+      "size": 24
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "Гормональная система",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438",
+      "text": "05",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "ГАСТРОЭНТЕРОЛОГИЯ",
+      "size": 24
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 1 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "ЖКТ и питание",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438",
+      "text": "06",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "ПЕДИАТРИЯ",
+      "size": 24
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "Здоровье детей",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438",
+      "text": "07",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "ТЕРАПИЯ",
+      "size": 24
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "Первичный маршрут лечения",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438",
+      "text": "08",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "СТОМАТОЛОГИЯ",
+      "size": 24
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "Диагностика и лечение зубов",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438",
+      "text": "09",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "ХИРУРГИЯ",
+      "size": 24
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "Консультации и стационар",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438",
+      "text": "10",
+      "size": 14
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "ФИЗИОТЕРАПИЯ",
+      "size": 24
+    },
+    {
+      "path": "03 / Services Directory / Directory / Content / Directory / Columns / Directory / Column 2 / OLAM/Internal/Department Row / Frame 438 / Copy",
+      "text": "Восстановление и реабилитация",
+      "size": 14
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Kicker",
+      "text": "КРУГЛОСУТОЧНО",
+      "size": 14
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Kicker",
+      "text": "БЕЗ ВЫХОДНЫХ",
+      "size": 14
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Title",
+      "text": "МРТ, МСКТ И РЕНТГЕН 24/7",
+      "size": 44
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Title",
+      "text": "Когда важно не терять время: диагностика доступна в любое время суток, включая выходные и праздники.",
+      "size": 16
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Title / OLAM / Button",
+      "text": "Записаться",
+      "size": 18
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Details",
+      "text": "Современная диагностика помогает врачу быстрее увидеть картину целиком и выбрать обоснованную тактику лечения.",
+      "size": 18
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Details / Facts / Fact 1",
+      "text": "24/7",
+      "size": 24
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Details / Facts / Fact 1",
+      "text": "МРТ, мскТ и рентген",
+      "size": 14
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Details / Facts / Fact 2",
+      "text": "2 филиала",
+      "size": 24
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Details / Facts / Fact 2",
+      "text": "Учтепа и Сергели",
+      "size": 14
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Details / Modalities / Tag",
+      "text": "МРТ",
+      "size": 14
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Details / Modalities / Tag",
+      "text": "МСКТ",
+      "size": 14
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Details / Modalities / Tag",
+      "text": "РЕНТГЕН",
+      "size": 14
+    },
+    {
+      "path": "04 / Diagnostics 24/7 / Diagnostics / Editorial / Diagnostics / Details / Modalities / Tag",
+      "text": "24/7",
+      "size": 14
+    }
+  ],
+  "Doctors": [
+    {
+      "path": "01 / Doctors Page Intro / Intro / Meta",
+      "text": "ГЛАВНАЯ  /  ВРАЧИ",
+      "size": 14
+    },
+    {
+      "path": "01 / Doctors Page Intro / Intro / Heading",
+      "text": "Врачи",
+      "size": 64
+    },
+    {
+      "path": "01 / Doctors Page Intro / Intro / Heading",
+      "text": "Выберите врача по специальности или найдите специалиста по имени. Если не уверены, с кого начать — поможем сориентироваться.",
+      "size": 18
+    },
+    {
+      "path": "01 / Doctors Page Intro / Intro / Find service / OLAM / Search",
+      "text": "Найти врача или специальность",
+      "size": 16
+    },
+    {
+      "path": "01 / Doctors Page Intro / Intro / Find service / Popular categories / Category / ПОПУЛЯРНОЕ",
+      "text": "ВСЕ ВРАЧИ",
+      "size": 14
+    },
+    {
+      "path": "01 / Doctors Page Intro / Intro / Find service / Popular categories / Category / ДИАГНОСТИКА",
+      "text": "ВЗРОСЛЫМ",
+      "size": 14
+    },
+    {
+      "path": "01 / Doctors Page Intro / Intro / Find service / Popular categories / Category / КОНСУЛЬТАЦИИ",
+      "text": "ДЕТЯМ",
+      "size": 14
+    },
+    {
+      "path": "01 / Doctors Page Intro / Intro / Find service / Popular categories / Category / ЛАБОРАТОРИЯ",
+      "text": "ДИАГНОСТИКА",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / Header / Copy",
+      "text": "СПЕЦИАЛИСТЫ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / Header / Copy",
+      "text": "Врачи OLAM",
+      "size": 44
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Рахматуллина Гулнора Митхатовна / Info / Info / Frame 439",
+      "text": "НЕВРОПАТОЛОГ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Рахматуллина Гулнора Митхатовна / Info / Info / Frame 439",
+      "text": "Рахматуллина Гулнора Митхатовна",
+      "size": 24
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Рахматуллина Гулнора Митхатовна / Info / Info / Frame 439",
+      "text": "Приём по записи",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Рахматуллина Гулнора Митхатовна / Info / Info",
+      "text": "ПОДРОБНЕЕ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Ашуров Аскар Акмалович / Info / Info / Frame 439",
+      "text": "ЛОР",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Ашуров Аскар Акмалович / Info / Info / Frame 439",
+      "text": "Ашуров Аскар Акмалович",
+      "size": 24
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Ашуров Аскар Акмалович / Info / Info / Frame 439",
+      "text": "Приём по записи",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Ашуров Аскар Акмалович / Info / Info",
+      "text": "ПОДРОБНЕЕ ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Джураева Азиза Адиловна / Info / Info / Frame 439",
+      "text": "ЭНДОКРИНОЛОГ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Джураева Азиза Адиловна / Info / Info / Frame 439",
+      "text": "Джураева Азиза Адиловна",
+      "size": 24
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Джураева Азиза Адиловна / Info / Info / Frame 439",
+      "text": "Приём по записи",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 1 / Doctor / Джураева Азиза Адиловна / Info / Info",
+      "text": "ПОДРОБНЕЕ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Башмакова Мадина Олеговна / Info / Info / Frame 439",
+      "text": "КАРДИОЛОГ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Башмакова Мадина Олеговна / Info / Info / Frame 439",
+      "text": "Башмакова Мадина Олеговна",
+      "size": 24
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Башмакова Мадина Олеговна / Info / Info / Frame 439",
+      "text": "Приём по записи",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Башмакова Мадина Олеговна / Info / Info",
+      "text": "ПОДРОБНЕЕ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Марданова Гулсина Дилмуродовна / Info / Info / Frame 439",
+      "text": "ВРАЧ ЛАБОРАНТ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Марданова Гулсина Дилмуродовна / Info / Info / Frame 439",
+      "text": "Марданова Гулсина Дилмуродовна",
+      "size": 24
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Марданова Гулсина Дилмуродовна / Info / Info / Frame 439",
+      "text": "Приём по записи",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Марданова Гулсина Дилмуродовна / Info / Info",
+      "text": "ПОДРОБНЕЕ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Абдуллаев Шавкат Уйгунович / Info / Info / Frame 439",
+      "text": "ВРАЧ УЗД",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Абдуллаев Шавкат Уйгунович / Info / Info / Frame 439",
+      "text": "Абдуллаев Шавкат Уйгунович",
+      "size": 24
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Абдуллаев Шавкат Уйгунович / Info / Info / Frame 439",
+      "text": "Приём по записи",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 2 / Doctor / Абдуллаев Шавкат Уйгунович / Info / Info",
+      "text": "ПОДРОБНЕЕ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Джураев Тохир Маливаевич / Info / Info / Frame 439",
+      "text": "ОКУЛИСТ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Джураев Тохир Маливаевич / Info / Info / Frame 439",
+      "text": "Джураев Тохир Маливаевич",
+      "size": 24
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Джураев Тохир Маливаевич / Info / Info / Frame 439",
+      "text": "Приём по записи",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Джураев Тохир Маливаевич / Info / Info",
+      "text": "ПОДРОБНЕЕ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Санаев Жахонгир Гайратович / Info / Info / Frame 439",
+      "text": "УРОЛОГ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Санаев Жахонгир Гайратович / Info / Info / Frame 439",
+      "text": "Санаев Жахонгир Гайратович",
+      "size": 24
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Санаев Жахонгир Гайратович / Info / Info / Frame 439",
+      "text": "Приём по записи",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Санаев Жахонгир Гайратович / Info / Info",
+      "text": "ПОДРОБНЕЕ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Каюмов Абдулхамид Абдурахманович / Info / Info / Frame 439",
+      "text": "СТОМАТОЛОГ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Каюмов Абдулхамид Абдурахманович / Info / Info / Frame 439",
+      "text": "Каюмов Абдулхамид Абдурахманович",
+      "size": 24
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Каюмов Абдулхамид Абдурахманович / Info / Info / Frame 439",
+      "text": "Приём по записи",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / List / Doctors / Row 3 / Doctor / Каюмов Абдулхамид Абдурахманович / Info / Info",
+      "text": "ПОДРОБНЕЕ",
+      "size": 14
+    },
+    {
+      "path": "02 / Doctors Directory / Doctors / More / OLAM / Button",
+      "text": "Показать ещё",
+      "size": 18
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Intro",
+      "text": "ПОМОЩЬ С ВЫБОРОМ",
+      "size": 14
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Intro",
+      "text": "Как выбрать врача",
+      "size": 44
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Intro",
+      "text": "Начать можно не со специальности, а с того, что вас беспокоит. Мы направим к нужному врачу и поможем подготовиться.",
+      "size": 18
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Intro / Choice / Contact",
+      "text": "ПОМОЖЕМ ПОДОБРАТЬ",
+      "size": 18
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Intro / Choice / Contact",
+      "text": "Свяжитесь с нами!",
+      "size": 16
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Intro / Choice / Contact / OLAM / Button",
+      "text": "Позвонить",
+      "size": 18
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Steps / OLAM/Internal/Selection Step / Step / Number",
+      "text": "01",
+      "size": 16
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Steps / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "Опишите симптом",
+      "size": 32
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Steps / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "В поиске можно указать жалобу — система подскажет подходящее направление.",
+      "size": 16
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Steps / OLAM/Internal/Selection Step / Step / Number",
+      "text": "02",
+      "size": 16
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Steps / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "Сравните специалистов",
+      "size": 32
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Steps / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "Выберите формат приёма, аудиторию и удобное время в расписании.",
+      "size": 16
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Steps / OLAM/Internal/Selection Step / Step / Number",
+      "text": "03",
+      "size": 16
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Steps / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "Запишитесь по номеру телефона",
+      "size": 32
+    },
+    {
+      "path": "03 / How to Choose a Doctor / Choice / Steps / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "Администратор уточнит детали и напомнит, что взять с собой.",
+      "size": 16
+    }
+  ],
+  "Contacts": [
+    {
+      "path": "01 / Contacts Page Intro / Intro / Meta",
+      "text": "ГЛАВНАЯ  /  КОНТАКТЫ",
+      "size": 14
+    },
+    {
+      "path": "01 / Contacts Page Intro / Intro / Heading",
+      "text": "Контакты",
+      "size": 64
+    },
+    {
+      "path": "01 / Contacts Page Intro / Intro / Heading",
+      "text": "Выберите удобный филиал, позвоните или напишите нам. Администратор поможет с записью и подскажет, как подготовиться к визиту.",
+      "size": 18
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Header / Copy",
+      "text": "ФИЛИАЛЫ",
+      "size": 14
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Header / Copy",
+      "text": "Наши адреса",
+      "size": 44
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Header",
+      "text": "ТАШКЕНТ • 2 ФИЛИАЛА",
+      "size": 16
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card / Frame 448 / Top",
+      "text": "Учтепа",
+      "size": 32
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card / Frame 448 / Top / Index",
+      "text": "01",
+      "size": 16
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card / Frame 448",
+      "text": "Uchtepa tumani, Katta Qani ko‘chasi, 37A",
+      "size": 18
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card",
+      "text": "+998 71 272 99 55\n+998 71 272 50 02",
+      "size": 24
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card",
+      "text": "ЕЖЕДНЕВНО • КРУГЛОСУТОЧНО",
+      "size": 14
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card / Actions / OLAM / Button",
+      "text": "Позвонить",
+      "size": 16
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card / Actions / OLAM / Button",
+      "text": "Маршрут",
+      "size": 16
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card / Frame 449 / Top",
+      "text": "Сергели",
+      "size": 32
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card / Frame 449 / Top / Index",
+      "text": "02",
+      "size": 16
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card / Frame 449",
+      "text": "Sergeli-7, Shokir ariq ko‘chasi, 88",
+      "size": 18
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card",
+      "text": "+998 95 144 99 55\n+998 95 145 50 02",
+      "size": 24
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card",
+      "text": "ЕЖЕДНЕВНО • КРУГЛОСУТОЧНО",
+      "size": 14
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card / Actions / OLAM / Button",
+      "text": "Позвонить",
+      "size": 16
+    },
+    {
+      "path": "02 / Contacts Branches / Branches / Cards / OLAM/Internal/Branch Card / Actions / OLAM / Button",
+      "text": "Маршрут",
+      "size": 16
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Intro",
+      "text": "ПЕРЕД ВИЗИТОМ",
+      "size": 14
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Intro",
+      "text": "Как подготовиться",
+      "size": 44
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Intro",
+      "text": "После записи администратор уточнит, нужна ли специальная подготовка. Для большинства консультаций достаточно документов и предыдущих результатов.",
+      "size": 18
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Intro / Visit / Help",
+      "text": "ОСТАЛИСЬ ВОПРОСЫ?",
+      "size": 18
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Intro / Visit / Help",
+      "text": "Свяжитесь с нами!",
+      "size": 16
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Intro / Visit / Help / OLAM / Button",
+      "text": "Позвонить",
+      "size": 18
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Checklist / OLAM/Internal/Selection Step / Step / Number",
+      "text": "01",
+      "size": 16
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Checklist / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "Возьмите документы",
+      "size": 32
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Checklist / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "Паспорт и, если есть, выписки, назначения и результаты прошлых исследований.",
+      "size": 16
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Checklist / OLAM/Internal/Selection Step / Step / Number",
+      "text": "02",
+      "size": 16
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Checklist / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "Уточните подготовку",
+      "size": 32
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Checklist / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "Для анализов и диагностики могут действовать ограничения по еде, воде или лекарствам.",
+      "size": 16
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Checklist / OLAM/Internal/Selection Step / Step / Number",
+      "text": "03",
+      "size": 16
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Checklist / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "Приезжайте чуть раньше",
+      "size": 32
+    },
+    {
+      "path": "04 / Before Your Visit / Visit / Checklist / OLAM/Internal/Selection Step / Step / Copy",
+      "text": "Заложите 10–15 минут на оформление и спокойное знакомство с клиникой.",
+      "size": 16
+    }
+  ]
+}
